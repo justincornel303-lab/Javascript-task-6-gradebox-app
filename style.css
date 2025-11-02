@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "serif";
+}
+
+body{
+    background-color: rgb(142, 241, 241);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+header {
+    background-color: teal;
+    text-align: center;
+    color: bisque;
+}
